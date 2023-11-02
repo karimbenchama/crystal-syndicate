@@ -2,3 +2,4 @@
 
 - 2023-10-31: improve error handling in deploy script
 - 2023-11-02: add security notes
+- 2023-11-02: fix nonce handling in mint
