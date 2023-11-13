@@ -5,3 +5,4 @@
 - 2023-11-02: fix nonce handling in mint
 - 2023-11-12: add metadata generation script
 - 2023-11-12: add collection config
+- 2023-11-13: document deployment steps
