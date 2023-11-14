@@ -8,3 +8,4 @@
 - 2023-11-13: document deployment steps
 - 2023-11-13: bump dependency versions
 - 2023-11-13: add metadata generation script
+- 2023-11-14: update contract compiler
