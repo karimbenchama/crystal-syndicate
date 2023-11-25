@@ -10,3 +10,4 @@
 - 2023-11-13: add metadata generation script
 - 2023-11-14: update contract compiler
 - 2023-11-25: configure hardhat network
+- 2023-11-25: configure hardhat network
